@@ -1,0 +1,6 @@
+REPORTE DE NOTAS FINALES
+------------------------
+Estudiante: Abraham | Promedio: 15.0 | Estado: Aprobado
+Estudiante: Fernando | Promedio: 13.0 | Estado: Aprobado
+Estudiante: Valentina | Promedio: 17.5 | Estado: Aprobado
+Estudiante: Jhoans | Promedio: 6.0 | Estado: Reprobado
